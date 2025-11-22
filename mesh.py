@@ -362,7 +362,7 @@ class Mesh:
         vn = safe_normalize(vn)
 
         self.vn = vn
-        self.fn = self.f
+        self.fn = face_normals
 
     def auto_uv(self, cache_path=None, vmap=True):
         # try to load cache
