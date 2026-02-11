@@ -668,7 +668,7 @@ class MiniCam:
             .cuda()
         )
         self.full_proj_transform = self.world_view_transform @ self.projection_matrix
-        self.camera_center = -torch.tensor(c2w[:3, 3]).cuda()
+        self.camera_center = torch.tensor(c2w[:3, 3]).cuda()
 
 
 class Renderer:
